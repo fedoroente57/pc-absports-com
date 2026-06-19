@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fedoroente57.github.io/pc-absports-com/sitemap.xml
